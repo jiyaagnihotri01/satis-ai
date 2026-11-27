@@ -1,0 +1,7 @@
+Metric,Value
+Reviews analysed,1300
+Negative reviews,635
+Neutral reviews,17
+Positive reviews,648
+Selected model,Logistic Regression
+Weak-label test accuracy,0.7808
